@@ -19,3 +19,7 @@
 **Sean:**
 - Lwc trailhead, starting LWC exercise
 - More Lwc, more trailheads
+
+**Drew:**
+-Worked on Javascript Calculator a bit, still need functionality
+-Will be continuing on calculator, trailhead, and preparing for our first quiz next week
