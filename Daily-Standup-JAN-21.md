@@ -1,9 +1,21 @@
-1/20/2022
+1/21/2022
 
-did yesterday:
+**John:**
+- Worked on lwc exercise
+- Will be working on trailheads for lwc
 
-doing today:
+**Gabe:**
+- Worked on completing JS exercise/starting LWC exercise
+- Will be continuing with the LWC exercise
 
-foreseen hangups:
+**Nai:**
+- Worked on practicing Javascript, rewatched LWC lectures
+- Will start LWC trailheads and exercises
 
+**Luz:**
+- Lecture loopback, qc prep
+- Notecards, LWC exercise
 
+**Sean:**
+- Lwc trailhead, starting LWC exercise
+- More Lwc, more trailheads
