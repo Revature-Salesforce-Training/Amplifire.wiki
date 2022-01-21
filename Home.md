@@ -5,3 +5,9 @@ Here you will find notes from our daily scrum standup meetings, and possibly oth
 You can also find our team Kanban board in the Projects tab.
 
 May the Sales be with you!
+
+## Links
+
+- Stand-up notes:
+  - [Notes Index](https://github.com/Revature-Salesforce-Training/Amplifire/wiki/Standup-Notes-Index)
+- [Scrummaster prompt](https://github.com/Revature-Salesforce-Training/Amplifire/Scrummaster-Prompt)
