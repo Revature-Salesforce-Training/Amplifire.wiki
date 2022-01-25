@@ -8,7 +8,7 @@
 
 
 **Luz:**
-
+♦ worked on flashcards and ethan's exercises.
 
 **Drew:**
 
