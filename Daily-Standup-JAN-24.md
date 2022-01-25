@@ -1,6 +1,3 @@
-**John:**
-
-
 **Gabe:**
 
 
@@ -16,3 +13,5 @@
 ♦ Need to study for QC for Tuesday
 
 **Sean:**
+- Worked on LWC trailhead
+- Will be working on p0 part 1
