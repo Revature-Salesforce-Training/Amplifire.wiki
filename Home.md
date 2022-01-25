@@ -12,4 +12,4 @@ May the Sales be with you!
 
 - Stand-up notes:
   - [Notes Index](https://github.com/Revature-Salesforce-Training/Amplifire/wiki/Standup-Notes-Index)
-- [Scrummaster prompt](https://github.com/Revature-Salesforce-Training/Amplifire/Scrummaster-Prompt)
+- [Scrummaster prompt](https://github.com/Revature-Salesforce-Training/Amplifire/wiki/Scrummaster-Prompt)
