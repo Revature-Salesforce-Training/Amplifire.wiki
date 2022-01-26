@@ -3,8 +3,8 @@
 
 **Nai:**
 - QC preparation
-- Practiced JS with Trailheads and Calc exercise
-- Will dive into LWC and SLDS (stud&trailhead)
+- Practicing JS with Trailheads and Calc exercise
+
 
 **Luz:**
 ♦ worked on flashcards and ethan's exercises.
