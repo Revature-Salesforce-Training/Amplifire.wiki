@@ -1,4 +1,6 @@
 **Gabe:**
+-Prepared for QC with JavaScript, LWC flashcards
+-Fixed Github Issue with Project 0, started to add SLDS elements
 
 
 **Nai:**
