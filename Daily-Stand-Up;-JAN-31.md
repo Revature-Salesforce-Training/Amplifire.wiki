@@ -13,6 +13,6 @@
    - worked on: review lecture; flashcards
    - will work on: fronted p0
 
-#Gabe:
+# Gabe:
    - worked on: quiz prep; trailheads;
    - will work on: adding to UI; study data mngmt;
