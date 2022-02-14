@@ -14,3 +14,7 @@ Sprint: 3 weeks Velocity: 21
 -Sticking the the time deadline for presenting
 -Presenting the features of Salesforce more instead of talking about them
 -Implementing more features to my SPA
+
+## What we did well/could improve(group)?
+-Did well on presenting and being thorough
+-Make sure to stick to time on our presentation
