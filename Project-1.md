@@ -6,7 +6,7 @@ Create a LWC Experience Cloud site & Imperative business solutions.
 __Q's for Ethan__: 
 - Is the "fresh org" the p0 org, or a brand new trailhead playground?
 
-__Business
+__Business__
 - [ ] Pick a p0 business to build on
 - [ ] Define user stories
 - [ ] Wire-frame app
@@ -17,22 +17,22 @@ __Business
 			- Dashboards/reports
 			- Other business use cases?
 
-__LWC
+__LWC__
 - [ ] Single-page app
 	- [ ] Utilize experience cloud for app
 - [ ] Uniform customized styling: 
 	- CSS
 	- SLDS
 
-__Imperative Development
+__Imperative Development__
 - [ ] Apex class to work in conjunction to ExpCloud features
 	- Brainstorm use cases from business perspective
 - [ ] Apex triggers that meet best practice
 
-__Declarative Development
+__Declarative Development__
 - [ ] Any additional flows/solutions needed
 
-__Sales & Service Cloud
+__Sales & Service Cloud__
 - [ ] Should include the unique tools and capabilities of sales and service cloud apps
 	- Assignment rules
 	- Auto-response rules
