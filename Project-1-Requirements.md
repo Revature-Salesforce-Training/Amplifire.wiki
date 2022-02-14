@@ -12,10 +12,10 @@ __Business__
 - [ ] Wire-frame app
 - [ ] Create github repo and clone
 - [ ] Define relevant features in our app
-- Possible relevant features:
-  - Ease of use/QoL w/ screen flows containing custom components?
-  - Dashboards/reports
-  - Other business use cases?
+  - Possible relevant features:
+    - Ease of use/QoL w/ screen flows containing custom components?
+    - Dashboards/reports
+    - Other business use cases?
 
 __LWC__
 - [ ] Single-page app
