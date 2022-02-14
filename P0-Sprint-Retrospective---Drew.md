@@ -1,8 +1,8 @@
 # P0 Sprint Retrospective
-Drew Williams
-2/14/22
-Cohort 20220118
-Sprint: 3 weeks Velocity: 21
+* Drew Williams
+* 2/14/22
+* Cohort 20220118
+* Sprint: 3 weeks Velocity: 21
 
 
 ## What went well?
