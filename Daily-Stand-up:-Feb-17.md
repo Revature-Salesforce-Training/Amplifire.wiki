@@ -2,7 +2,7 @@
 * Worked - Studied for practice ADM, made flashcards
 * Will work - Work on P1, studying for practice ADM, making flashcards
 * Roadblocks - None to report
-*  
+
 # Sean
 * Worked - Worked on wireframe and what it would look like in JS, CSS
 * Will work - Continuing on wireframe, practicing for ADM exam
