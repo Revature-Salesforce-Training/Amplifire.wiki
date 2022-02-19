@@ -1,7 +1,12 @@
 # Stories: 
-- [ ] User can manage their own marketing campaign and branding
+- [ ] (Bookseller?) User can manage their own marketing campaign and branding
 - [ ] User can chat with a Support Agent 
 - [ ] User can view their sales totals, ratings 
-- [ ] User can find help with frequently asked questions
+- [ ] (Customer?) User can find help with frequently asked questions
 - [ ] User needs to be able to list new books
 - [ ] User needs to be able to edit their listings
+- [ ] As a Customer, I need to browse through genre catalogues and buy books.
+- [ ] As a Customer, I can fill out a case for a feedback, issues, or questions.
+- [ ] As a Customer Service Employee, I need to accept cases assigned to me and resolve them.
+- [ ] As a Marketing Employee, I need to run campaigns to attract authors and their books.
+- [ ] As a Marketing Employee, I need to accept leads assigned to me and turn them into accounts.
