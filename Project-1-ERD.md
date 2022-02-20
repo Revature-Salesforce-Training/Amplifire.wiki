@@ -1,11 +1,1 @@
-<!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=5,IE=9" ><![endif]-->
-<!DOCTYPE html>
-<html>
-<head>
-<title>BookstoreERD</title>
-<meta charset="utf-8"/>
-</head>
-<body><div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph="{&quot;highlight&quot;:&quot;#0000ff&quot;,&quot;nav&quot;:true,&quot;resize&quot;:true,&quot;toolbar&quot;:&quot;zoom layers tags lightbox&quot;,&quot;edit&quot;:&quot;_blank&quot;,&quot;xml&quot;:&quot;&lt;mxfile host=\&quot;app.diagrams.net\&quot; modified=\&quot;2022-02-20T22:37:28.860Z\&quot; agent=\&quot;5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/87.0.4280.88 Safari/537.36\&quot; etag=\&quot;Tj0G1OvkcJu5wCsuZjIW\&quot; version=\&quot;16.6.1\&quot; type=\&quot;google\&quot;&gt;&lt;diagram id=\&quot;kqQoAUH7UOWSgaqOa107\&quot; name=\&quot;Page-1\&quot;&gt;7Zpbc6IwFMc/jY/tkARQH1Vqd2d2ZzvrdLY+ppACUyRuiLf99BskCCG6XlqLS31xyMmF5Px/OblgCw0my3uGp8F36pGoBQ1v2UJOC8I2tMVvalhlBqtrZQafhV5mMgrDKPxDMiPIrbPQI4m0ZSZOacTDqWp0aRwTlys2zBhdqMVeaOQphin2idKN1DBycUS0Yr9CjweZtWOVSn8hoR/kbwaGzHnG7qvP6CyW72tB5PQc6HSy7AnO25LlkwB7dFEyobsWGjBKefY0WQ5IlLpWddtwR+6m34zE/JAKAZiCuXvjsvHIGc2+PZoxj29kK3MczaQ/+pS+yg7zVe6kRRByMppiN00vBAct1A/4JBIpIB5xMs2keQmXRLyun3BGX8mARpStG0DGsNPvOCLHw0mQFlnXewmjqFRo2LuzBu3UTmNesgMT2abwV18fct5/wjhZlkzSBfeETghnK1FE5kJbyiFxFV3L0ouS+NIUlHTPbVji5m9aLlwuHqTXj1AAago4JArFgFZvVuEgX++W6owqWBURrJpFQJoIQzynTLi7wSKY0FJUQJ2aVTA1Fe5JzIQExgBzHFF/1mg5gDop6lbD0tT4Gv+ehY2OS7CraoC6NYtg71ifjZGoTFiTpYBQkcI061WirSnxg3nvoMBFOR1YF8Z/R/P6T8zD2G8w+F1bkQCgmsHvahJoziex10uPYiLlRjhJQlf1PlmG/Kn0PBbPxq0lU046cCNPrPJELDr/VBRMk+NyXlFtncrrHa9lhJ9J1N+c5kpF5HnuBLkTOmMu+YdXpRM5Zj7h+8MO8fJT7A54SnRYW+jIbYxEYv7M1bPvNmTkGx5oKEa2YROZlfgAK9Rl45a1yofRakOVhRa2Kw1ljtEaWhO8GfbpUOd7rfeguiB5XMrZTvXBdPY60AC98jwAyiwoJsWOeVAL1eaBVIPPQTUCH0y1fp1zPNUnxt2PmQ21UG1fqa41Vuu3M49J03beZvVKDNa88wb6bcwH7/vU9a69b8Fr2MbvGkzOE0z0a63TN34K1vBArkEzuc6/3e3junPl+ixc6zeFNWz94Bn2fjVjjQ7kGl25PgvX+r3rW7hun/kuqZgKhiCnvDzYe5YHkXggLBT+IqxV4xH+YOCtiwLeQhVO7f8VeP3K+3Tgj7wzOmlj07RAbl8U180J5O/xHWHDdR5eC7YB3Et3mqrG2O3Ify7ir98YzkJ83u9zEY9s9Cbibw1luy4aPH6L0rSpcFmnU2gDdSrkQfToqQDUhqBdaejkqSCSxV9Ys+LF34TR3V8=&lt;/diagram&gt;&lt;/mxfile&gt;&quot;}"></div>
-<script type="text/javascript" src="https://viewer.diagrams.net/js/viewer-static.min.js"></script>
-</body>
-</html>
+![BookstoreERD drawio](https://user-images.githubusercontent.com/44251263/154867596-d6d685bb-be40-4314-af40-8674a0503f39.png)
