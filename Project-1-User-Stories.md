@@ -10,3 +10,4 @@
 - [ ] As a Customer Service Employee, I need to accept cases assigned to me and resolve them.
 - [ ] As a Marketing Employee, I need to run campaigns to attract authors and their books.
 - [ ] As a Marketing Employee, I need to accept leads assigned to me and turn them into accounts.
+- [ ] As a User I would like to be easily guided through the bookstore app's user interface.
