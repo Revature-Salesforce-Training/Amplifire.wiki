@@ -46,7 +46,6 @@ __Sales & Service Cloud__
 - Group effort
   - Each prepare 4 minutes section
     - We need to each pick a split of the features/requirements
-  - Someone will use last minutes for org deployment demo
 - Powerpoint
 - Practice
   - Transitions
