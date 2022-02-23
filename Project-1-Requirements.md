@@ -43,10 +43,6 @@ __Sales & Service Cloud__
 
 ## Presentation Checklist
 - 20 Minutes! (including Deployment Demo)
-- Org Deployment 
-  - Part of presentation will be cloning the project (live), and pushing to a fresh org
-  - [ ] Ensure final project deliverable can be pushed to org
-  - [ ] Set up fresh org 
 - Group effort
   - Each prepare 4 minutes section
     - We need to each pick a split of the features/requirements
