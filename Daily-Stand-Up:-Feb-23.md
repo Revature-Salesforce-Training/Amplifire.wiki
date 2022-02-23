@@ -9,9 +9,9 @@
 * Roadblocks - None
 
 # Gabe
-* Worked - 
-* Will work - 
-* Roadblocks - 
+* Worked - Worked on order component as well as order class
+* Will work - Complete component, trigger, escalation rule.
+* Roadblocks - Oversleeping
 
 # Drew
 * Worked - Worked on component and trigger
