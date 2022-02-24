@@ -14,6 +14,6 @@
 * Roadblocks - 
 
 # Drew
-* Worked - 
-* Will work - 
-* Roadblocks - 
+* Worked - Worked on component and trying to select panels to view, researched more on triggers
+* Will work - Completing component and trigger
+* Roadblocks - Getting component to work correctly
