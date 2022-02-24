@@ -9,9 +9,9 @@
 * Roadblocks - Tracking down the conditional rendering bug.
 
 # Gabe
-* Worked - Added trigger to auto-populate order with delivery, added new methods of apex class
+* Worked - Added trigger to auto-populate order with delivery, added new methods for apex class
 * Will work - Create case assignment rules + add SLDS to component.
-* Roadblocks - 
+* Roadblocks - Testing
 
 # Drew
 * Worked - Worked on component and trying to select panels to view, researched more on triggers
