@@ -10,7 +10,7 @@
 
 # Gabe
 * Worked - Worked on order component as well as order class
-* Will work - Complete component, trigger, escalation rule.
+* Will work - Complete component, trigger, case assignment rule.
 * Roadblocks - Oversleeping
 
 # Drew
