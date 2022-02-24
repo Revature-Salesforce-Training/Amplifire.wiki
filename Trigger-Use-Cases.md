@@ -5,6 +5,10 @@
       customer object has been created updated. 
 # Use Case 2: Custom Validation
     - I think peter gave us a challenge to implement a trigger that does this.
+    - here's the challenge: 
+           create a trigger on contact 
+           This trigger will need to check and make sure there are no duplicates
+           if there is a duplicate, then you will need to add an error to the top of the page.
 
 # Use Case 3: Bulk DML processing 
     - there s good examples of this in trailhead: [link to trailhead](https://trailhead.salesforce.com/en/content/learn/modules/apex_triggers/apex_triggers_intro)
