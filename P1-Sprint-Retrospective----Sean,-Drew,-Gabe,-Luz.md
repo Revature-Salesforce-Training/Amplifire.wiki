@@ -16,3 +16,24 @@ I think the process of building this project as a group really brought us closer
 We need to put more into the planning end of things and define more definitively not only the project, but the pace and manor in which we implement specs. I also should have split my focus more effectively between the main container component loading in experience cloud, and my personal component/feature contribution; I feel that the final result left a lot to be desired in the stylistic department, especially considering other teams stunning contributions. I need to up my css game.
 
 All in all, this was a fun project that opened my eyes to a great number of powerful imperative tools at our disposal as Salesforce Platform Developers, and Full-Stack Devs in general. Looking forward to the next one! 
+
+
+-------------------------
+
+
+# P1 Retrospective
+Looking back at Project One: Experience Cloud
+
+Drew Williams
+Team AuraForce
+20220118 Cohort
+
+## Agile Data
+- **Sprint**: 1 1/2 weeks
+- **Velocity**: 12
+
+## What went well?
+I gained a better understanding of the lifecycle of projects and how we need to organize the entire project moving forwards. We learned a lot as a group and I think that helped everyone together. 
+
+## What could be improved?
+Planning the project and making sure that everything comes together on time is key going forward. For me, writing better code that's dynamic is something I want to focus on as well.
