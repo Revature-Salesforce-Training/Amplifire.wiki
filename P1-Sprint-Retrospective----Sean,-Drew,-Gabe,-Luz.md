@@ -37,3 +37,24 @@ I gained a better understanding of the lifecycle of projects and how we need to 
 
 ## What could be improved?
 Planning the project and making sure that everything comes together on time is key going forward. For me, writing better code that's dynamic is something I want to focus on as well.
+
+
+-------------------------
+
+
+# P1 Retrospective
+Looking back at Project One: Experience Cloud
+
+Gabriel Anton
+Team AuraForce
+20220118 Cohort
+
+## Agile Data
+- **Sprint**: 1 1/2 weeks
+- **Velocity**: 12
+
+## What went well?
+The overall team dynamic was cooperative and amicable, we understood each other's strengths and weaknesses enough to help each through their tasks. Getting the project started was quick and simple, and pushing all the changes and merging was straigthforward with no issues.
+
+## What could be improved?
+Making sure that we all know how the business model works, how the ERD works, and planning which features we each will implement. Also, we need to make sure that none of our implemented functions interfere with one another, e.g. a validation preventing a form to be filled. 
