@@ -1,6 +1,6 @@
 --------------------------------------
 
-# 2/7/22
+# 1/31/22
 
 # Luz:
    - worked on: made flashcards;
@@ -20,7 +20,7 @@
 
 --------------------------------------
 
-# 2/8/22
+# 2/1/22
 
 # Drew:
     - worked on: project 0 part 2,3
@@ -40,7 +40,7 @@
    - working on: writing script for project 0;
 --------------------------------------
 
-# 2/9/22
+# 2/2/22
 
 # Drew:
     - worked on: presentation and practice quiz
@@ -60,7 +60,7 @@
 
 --------------------------------------
 
-# 2/10/22
+# 2/3/22
 
 # Sean:
     worked on: reviewed Apex; reviewed lecture
@@ -80,7 +80,7 @@
 
 --------------------------------------
 
-# 2/11/22
+# 2/4/22
 
 # Sean:
     - worked on: trailheads, practice exam
