@@ -70,38 +70,46 @@
 
 # 2/3/22
 
-# Sean:
-    worked on: reviewed Apex; reviewed lecture
-    will work on: Apex, SOQL, SOSL
-
-# Luz: 
-   worked on: reviewed Apex; reviewed lecture
-   will work on: Apex, SOQL, SOSL
-
-# Drew:
-    worked on: reviewed Apex; caught up sleep
-    will work on: Apex, SOQL, SOSL
-
 # Gabe:
-    worked on: reviewed Apex Lecture; caught up sleep
-    will work on: study developer console and how to run apex;
+   - worked on: trailhead; frontend for p0;
+   - will work on: frontend for p0; add apps to playground
+
+# Sean:
+   - worked on: trailheads; 
+   - will work on: project 0;
+
+# Drew: 
+   - worked on: project 0 part 2; data model & security
+   - will work on: trailheads; 
+
+# Luz:
+   - worked on: setting up dev tools for slds, lwc;frontend
+   - will work on: frontend
+
+# Nai: 
+   - worked on: project0; 
+   - will work on: project 0;
 
 --------------------------------------
 
 # 2/4/22
 
-# Sean:
-    - worked on: trailheads, practice exam
-    - will work on: apex trialheads, practice exam
+# Nai:
+    - worked on: review lecture; flashcards;
+    - will work on: project 0;
 
 # Gabe:
-    - worked on: soql, sosl, apex challenges.
-    - will work on: 2 practice exams
+   - worked on: project0; trailhead; flashcards
+   - will work on: frontend, data security for p0;
 
-# Luz:
-    - worked on: trailhead;
-    - will work on: trailhead, 
+# Sean:
+   - worked on: project 0;
+   - will work on: project 0;
 
 # Drew:
-    - worked on: apex, triggers, studying practice exam
-    - will work on: practice exams, apex notes
+   - worked on: part 2 & 3 project 0;
+   - will work on: project 0; flashcards
+
+# Luz:
+   - worked on: review lecture; frontend for project0
+   - will work on: project 0 all parts;
