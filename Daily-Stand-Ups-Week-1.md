@@ -2,29 +2,13 @@
 
 # 1/18/22
 
-# Luz 
-* Worked - Reviewed last week's content, ADM studying.
-* Will work - Begin with P2 and choose a plan from the beginning.
-* Roadblocks - None
- 
-# Sean
-* Worked - Went over P2 details
-* Will work - Continue to study for P2
-* Roadblocks - None
-
-# Gabe
-* Worked - Reviewed Week 6 content, 
-* Will work - Study for QC, lay out the foundations for P2
-* Roadblocks - None
-
-# Drew
-* Worked - Wrote flashcards to study for the quizzes, a mental breather.
-* Will work - Study for QC, laying out foundation for P2
-* Roadblocks - None
+No stand-ups yet
 
 --------------------------------------
 
 # 1/19/22
+
+No stand-ups yet
 
 --------------------------------------
 
@@ -58,3 +42,26 @@
 
 # 1/21/22
 
+# John:
+- Worked on lwc exercise
+- Will be working on trailheads for lwc
+
+# Gabe:
+- Worked on completing JS exercise/starting LWC exercise
+- Will be continuing with the LWC exercise
+
+# Nai:
+- Worked on practicing Javascript, rewatched LWC lectures
+- Will start LWC trailheads and exercises
+
+# Luz:
+- Lecture loopback, qc prep
+- Notecards, LWC exercise
+
+# Sean:
+- Lwc trailhead, starting LWC exercise
+- More Lwc, more trailheads
+
+# Drew:
+- Worked on Javascript Calculator a bit, still need functionality
+- Will be continuing on calculator, trailhead, and preparing for our first quiz next week
