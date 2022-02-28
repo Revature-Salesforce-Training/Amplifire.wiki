@@ -2,117 +2,114 @@
 
 # 1/31/22
 
-# Sean
-* Worked - Kanban board, specs for project 1, took practice ADM
-* Will work - finish Kanban cards, working on project 1
-* Roadblocks - no roadblocks
+# Drew:
+    - worked on: flash cards, p0
+    - will work on: trailmixes
 
-# Luz
-* Worked - going over trailheads, apex documentation, SOSL/SOQL, made flashcards
-* Will work - study for ADM and QC
-* Roadblocks - no roadblocks
+# Nai:
+   - worked on: trailmixes
+   - will work on: p0;
 
-# Gabe
-* Worked - studying for QC, worked on trailheads, took a practice ADM
-* Will work - write more Apex code, take another practice ADM
-* Roadblock - no roadblocks
+# Sean: 
+   - worked on: trailmixes; 
+   - will work on: project0
+# Luz:
+   - worked on: lecture; flashcards
+   - will work on: p0 front end
 
-# Drew
-* Worked - studied for adm, did a practice test, worked on trailheads
-* Will work - study for QC, work on trailheads, study for adm
-* Roadblock - get a better understanding of apex 
-
+# Gabe:
+   - worked on: prep for quiz, trailheads;
+   - will work on: UI, data mgmt;
 --------------------------------------
 
 # 2/1/22
 
-# Luz 
-* Worked - Trailheads on Experience Cloud
-* Will work - Practice exam, dig into experience cloud
-* Roadblocks - None
- 
-# Sean
-* Worked - Trailheads on Experience Cloud
-* Will work - Trailheads on Experience Cloud, Wire-framing P1 site
-* Roadblocks - None
+# Sean:
+    - worked on: p0 frontend;
+    - will work on: qc studying;
 
-# Gabe
-* Worked - Studied testing/triggers in trailheads, studying for QC
-* Will work - Practice exam, working on P1
-* Roadblocks - None
+# Drew:
+    - worked on: trailmixes;
+    - will work on: qc and trailmixes
 
-# Drew
-* Worked - Apex Trailheads, studying for QC
-* Will work - Study and take practice exam
-* Roadblocks - Time management
+# Gabe:
+    - worked on: trailmixes; reviewed quizzes;
+    - will work on: qc; project 0;
+
+# Nai:
+    - worked on: reviewing/studying for qc;
+    - will work on: project0;
+
+# Luz:
+    - worked on: reviewing for qc;
+    - will work on: frontend;  
 --------------------------------------
 
 # 2/2/22
 
-# Luz 
-* Worked - Flashcards over practice ADM, 
-* Will work - Make more flashcards, work on P1
-* Roadblocks - None
- 
-# Sean
-* Worked - Took practice ADM, initial wireframing for p1 experience cloud site
-* Will work - Finish wireframing P1 site, practice for ADM
-* Roadblocks - Time management
+# Gabe:
+   - worked on: trailmixes on declarative programming
+   - will work on: frontend for p0; get to know process automation
 
-# Gabe
-* Worked - Studied for ADM, Made flashcards
-* Will work - Take another ADM practice test, P1
-* Roadblocks - None
+# Luz:
+   - worked on: trailmixes on declarative programming
+   - will work on: frontend p0;
 
-# Drew
-* Worked - Trailhead for Experience Cloud, studied for and took practice ADM
-* Will work - Take another ADM practice test, work on P1
-* Roadblocks - Time management
+# Nai:
+   - worked on: did the exercises for process automation; trailmixes for process builder
+   - will work on: frontend p0; trailmixes
 
+# Drew:
+   - worked on: frontend project 0;
+   - will work on: project 0;
+
+# Sean:
+   - worked on: trailmixes;
+   - will work on: project 0
 --------------------------------------
 
 # 2/3/22
 
-# Luz 
-* Worked - Studied for practice ADM, made flashcards
-* Will work - Work on P1, studying for practice ADM, making flashcards
-* Roadblocks - None to report
+# Gabe:
+   - worked on: trailhead; frontend for p0;
+   - will work on: frontend for p0; add apps to playground
 
-# Sean
-* Worked - Worked on wireframe and what it would look like in JS, CSS
-* Will work - Continuing on wireframe, practicing for ADM exam
-* Roadblocks - None to report
+# Sean:
+   - worked on: trailheads; 
+   - will work on: project 0;
 
-# Gabe
-* Worked - Studied for practice ADM, took practice content tests
-* Will work - Take another practice ADM, project work
-* Roadblocks - Stress for ADM exam
+# Drew: 
+   - worked on: project 0 part 2; data model & security
+   - will work on: trailheads; 
 
-# Drew
-* Worked - Working on Trailhead, studying on ADM practice
-* Will work - ADM practice, P1
-* Roadblocks - Time Management
+# Luz:
+   - worked on: setting up dev tools for slds, lwc;frontend
+   - will work on: frontend
+
+# Nai: 
+   - worked on: project0; 
+   - will work on: project 0;
 
 --------------------------------------
 
 # 2/4/22
 
-# Luz 
-* Worked - Study guide and topic quizzes for ADM
-* Will work - More flash cards/studying
-* Roadblocks - Time management
- 
-# Sean
-* Worked - Topic exams for ADM, made an Experience Cloud site
-* Will work - Practice for ADM, take real Exam
-* Roadblocks - Practicing Lightning Experience
+# Nai:
+    - worked on: review lecture; flashcards;
+    - will work on: project 0;
 
-# Gabe
-* Worked - Topic exams for ADM, Experience Cloud trailheads
-* Will work - Take more exams, take ADM exam tonight
-* Roadblocks - Getting more sleep
+# Gabe:
+   - worked on: project0; trailhead; flashcards
+   - will work on: frontend, data security for p0;
 
-# Drew
-* Worked - Studied for ADM
-* Will work - Taking another practice, Apex trailhead, take real Exam
-* Roadblocks - Time 
+# Sean:
+   - worked on: project 0;
+   - will work on: project 0;
+
+# Drew:
+   - worked on: part 2 & 3 project 0;
+   - will work on: project 0; flashcards
+
+# Luz:
+   - worked on: review lecture; frontend for project0
+   - will work on: project 0 all parts;
