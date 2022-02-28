@@ -22,48 +22,41 @@
 
 # 2/8/22
 
-# Luz 
-* Worked - Trailheads on Experience Cloud
-* Will work - Practice exam, dig into experience cloud
-* Roadblocks - None
- 
-# Sean
-* Worked - Trailheads on Experience Cloud
-* Will work - Trailheads on Experience Cloud, Wire-framing P1 site
-* Roadblocks - None
+# Drew:
+    - worked on: project 0 part 2,3
+    - will work on: slide for project 0;
 
-# Gabe
-* Worked - Studied testing/triggers in trailheads, studying for QC
-* Will work - Practice exam, working on P1
-* Roadblocks - None
+# Gabe:
+   - worked on: project 0 presentation
+   - will work on: front-end 
+   - road block: media query header
 
-# Drew
-* Worked - Apex Trailheads, studying for QC
-* Will work - Study and take practice exam
-* Roadblocks - Time management
+# Luz:
+   - worked on: project 0 part2 part 3;
+   - will work on: presentation slides
+
+# Sean:
+   - worked on: front-end; qc
+   - working on: writing script for project 0;
 --------------------------------------
 
 # 2/9/22
 
-# Luz 
-* Worked - Flashcards over practice ADM, 
-* Will work - Make more flashcards, work on P1
-* Roadblocks - None
- 
-# Sean
-* Worked - Took practice ADM, initial wireframing for p1 experience cloud site
-* Will work - Finish wireframing P1 site, practice for ADM
-* Roadblocks - Time management
+# Drew:
+    - worked on: presentation and practice quiz
+    - will work on: practice test questions
 
-# Gabe
-* Worked - Studied for ADM, Made flashcards
-* Will work - Take another ADM practice test, P1
-* Roadblocks - None
+# Gabe:
+    - worked on: project 0 presentation
+    - will work on: Apex
 
-# Drew
-* Worked - Trailhead for Experience Cloud, studied for and took practice ADM
-* Will work - Take another ADM practice test, work on P1
-* Roadblocks - Time management
+# Sean:
+    - worked on: project 0 presentation
+    - will work on: presentation and next project
+
+# Luz:
+    - worked on: presentation for project 0
+    - will work on: apex
 
 --------------------------------------
 
