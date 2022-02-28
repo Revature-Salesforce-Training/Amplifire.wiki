@@ -13,6 +13,7 @@
 # Luz:
    - worked on: setting up dev tools for slds, lwc;frontend
    - will work on: frontend
+
 # Nai: 
    - worked on: project0; 
    - will work on: project 0;
