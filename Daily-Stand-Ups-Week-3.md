@@ -1,6 +1,6 @@
 --------------------------------------
 
-# 1/14/22
+# 1/31/22
 
 # Sean
 * Worked - Kanban board, specs for project 1, took practice ADM
@@ -24,7 +24,7 @@
 
 --------------------------------------
 
-# 2/15/22
+# 2/1/22
 
 # Luz 
 * Worked - Trailheads on Experience Cloud
@@ -47,7 +47,7 @@
 * Roadblocks - Time management
 --------------------------------------
 
-# 2/16/22
+# 2/2/22
 
 # Luz 
 * Worked - Flashcards over practice ADM, 
@@ -71,7 +71,7 @@
 
 --------------------------------------
 
-# 2/17/22
+# 2/3/22
 
 # Luz 
 * Worked - Studied for practice ADM, made flashcards
@@ -95,7 +95,7 @@
 
 --------------------------------------
 
-# 2/18/22
+# 2/4/22
 
 # Luz 
 * Worked - Study guide and topic quizzes for ADM
