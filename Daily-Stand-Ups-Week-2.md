@@ -29,24 +29,21 @@
 # 1/25/22
 
 # Sean:
-    - worked on: p0 frontend;
-    - will work on: qc studying;
-
+     - worked on:   SLDS; trouble with setup/installation
+     - will work on: more SLDS;
+# Gabe: 
+     - worked on: Project 0: setting up;
+     - will work on: project0/SLDS
 # Drew:
-    - worked on: trailmixes;
-    - will work on: qc and trailmixes
-
-# Gabe:
-    - worked on: trailmixes; reviewed quizzes;
-    - will work on: qc; project 0;
-
-# Nai:
-    - worked on: reviewing/studying for qc;
-    - will work on: project0;
-
+    - worked on: setting up github and Project0;
+    - will work on: Project 0
+# Nai: 
+     - worked on: got comfortable with JS; reviewed exercises from ethan
+     - will work on: trailheads; lwc
 # Luz:
-    - worked on: reviewing for qc;
-    - will work on: frontend;  
+    - worked on: reviewing Friday's videos; set up project 0;
+    - will work on: project0 and trailmixes.
+
 --------------------------------------
 
 # 1/26/22
