@@ -62,46 +62,38 @@
 
 # 2/10/22
 
-# Luz 
-* Worked - Studied for practice ADM, made flashcards
-* Will work - Work on P1, studying for practice ADM, making flashcards
-* Roadblocks - None to report
+# Sean:
+    worked on: reviewed Apex; reviewed lecture
+    will work on: Apex, SOQL, SOSL
 
-# Sean
-* Worked - Worked on wireframe and what it would look like in JS, CSS
-* Will work - Continuing on wireframe, practicing for ADM exam
-* Roadblocks - None to report
+# Luz: 
+   worked on: reviewed Apex; reviewed lecture
+   will work on: Apex, SOQL, SOSL
 
-# Gabe
-* Worked - Studied for practice ADM, took practice content tests
-* Will work - Take another practice ADM, project work
-* Roadblocks - Stress for ADM exam
+# Drew:
+    worked on: reviewed Apex; caught up sleep
+    will work on: Apex, SOQL, SOSL
 
-# Drew
-* Worked - Working on Trailhead, studying on ADM practice
-* Will work - ADM practice, P1
-* Roadblocks - Time Management
+# Gabe:
+    worked on: reviewed Apex Lecture; caught up sleep
+    will work on: study developer console and how to run apex;
 
 --------------------------------------
 
 # 2/11/22
 
-# Luz 
-* Worked - Study guide and topic quizzes for ADM
-* Will work - More flash cards/studying
-* Roadblocks - Time management
- 
-# Sean
-* Worked - Topic exams for ADM, made an Experience Cloud site
-* Will work - Practice for ADM, take real Exam
-* Roadblocks - Practicing Lightning Experience
+# Sean:
+    - worked on: trailheads, practice exam
+    - will work on: apex trialheads, practice exam
 
-# Gabe
-* Worked - Topic exams for ADM, Experience Cloud trailheads
-* Will work - Take more exams, take ADM exam tonight
-* Roadblocks - Getting more sleep
+# Gabe:
+    - worked on: soql, sosl, apex challenges.
+    - will work on: 2 practice exams
 
-# Drew
-* Worked - Studied for ADM
-* Will work - Taking another practice, Apex trailhead, take real Exam
-* Roadblocks - Time 
+# Luz:
+    - worked on: trailhead;
+    - will work on: trailhead, 
+
+# Drew:
+    - worked on: apex, triggers, studying practice exam
+    - will work on: practice exams, apex notes
