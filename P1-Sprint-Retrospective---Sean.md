@@ -1,0 +1,18 @@
+# P1 Retrospective
+Looking back at Project One: Experience Cloud
+
+Sean Whitley
+Team AuraForce
+20220118 Cohort
+
+## Agile Data
+- **Sprint**: 1 1/2 weeks
+- **Velocity**: 17
+
+## What went well?
+I think the process of building this project as a group really brought us closer as a squad, and we've got a better understanding of strengths and weaknesses within the group. We also learned a lot about organization, sfdx cli, git and github, and a need for concise planning; all within the frame of delivering a product to "to the showroom floor", so to speak. Experience cloud is a very cool feature that I imagine I'll be making use of in the future quite heavily, both in professional life and personal projects.
+
+## What could be improved?
+We need to put more into the planning end of things and define more definitively not only the project, but the pace and manor in which we implement specs. I also should have split my focus more effectively between the main container component loading in experience cloud, and my personal component/feature contribution; I feel that the final result left a lot to be desired in the stylistic department, especially considering other teams stunning contributions. I need to up my css game.
+
+All in all, this was a fun project that opened my eyes to a great number of powerful imperative tools at our disposal as Salesforce Platform Developers, and Full-Stack Devs in general. Looking forward to the next one! 
