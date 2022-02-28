@@ -13,12 +13,12 @@
 
 
 **Luz:**
-♦ worked on flashcards and ethan's exercises.
+- worked on flashcards and ethan's exercises.
 
 **Drew:**
 
-♦ Worked on JS Calculator functionality, started trailheads
-♦ Need to study for QC for Tuesday
+- Worked on JS Calculator functionality, started trailheads
+- Need to study for QC for Tuesday
 
 **Sean:**
 - Worked on LWC trailhead
