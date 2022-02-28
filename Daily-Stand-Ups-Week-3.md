@@ -1,6 +1,6 @@
 --------------------------------------
 
-# 2/14/22
+# 1/14/22
 
 # Sean
 * Worked - Kanban board, specs for project 1, took practice ADM
