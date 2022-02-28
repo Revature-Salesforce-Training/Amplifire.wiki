@@ -48,8 +48,8 @@
 # 2/2/22
 
 # Gabe:
-   - worked on: trailmixes on declarative programming
-   - will work on: frontend for p0; get to know process automation
+   - worked on: declarative programming trails
+   - will work on: frontend for p0; process automation
 
 # Luz:
    - worked on: trailmixes on declarative programming
@@ -60,7 +60,7 @@
    - will work on: frontend p0; trailmixes
 
 # Drew:
-   - worked on: frontend project 0;
+   - worked on: project 0 front end;
    - will work on: project 0;
 
 # Sean:
