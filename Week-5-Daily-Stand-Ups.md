@@ -2,25 +2,25 @@
 
 # 2/21/22
 
-# Luz 
-* Worked - Reviewed last week's content, ADM studying.
-* Will work - Begin with P2 and choose a plan from the beginning.
-* Roadblocks - None
- 
 # Sean
-* Worked - Went over P2 details
-* Will work - Continue to study for P2
-* Roadblocks - None
+* Worked = Study for exam, created and wireframe and set up an experience cloud site
+* Will work - Study for QC, implement Apex trigger for listing products
+* Roadblock - no roadblocks 
+
+# Luz
+* Worked - Studied for exam, studied topics
+* Will Work - Data analytics dashboard for P1: reports and stats for bookseller or manager
+* Roadblock - Add custom lwc component to Experience Cloud site
 
 # Gabe
-* Worked - Reviewed Week 6 content, 
-* Will work - Study for QC, lay out the foundations for P2
-* Roadblocks - None
+* Worked - Studed for cert exam. firgued out role in P1, set up repo and customized Experience Cloud site.
+* Will work - Try to get more custom objects and features into the org for P1, study for QC
+* Roadblock - no roadblocks
 
 # Drew
-* Worked - Wrote flashcards to study for the quizzes, a mental breather.
-* Will work - Study for QC, laying out foundation for P2
-* Roadblocks - None
+* Worked - Study for exam
+* Will Work - on the agent chat feature on P1 and Apex trigger, Study for QC
+* Roadblock - no roadblocks
 
 --------------------------------------
 
