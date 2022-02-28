@@ -1,39 +1,39 @@
 --------------------------------------
 
-# 2/28/22
+# 2/14/22
 
-# Luz 
-* Worked - Reviewed last week's content, ADM studying.
-* Will work - Begin with P2 and choose a plan from the beginning.
-* Roadblocks - None
- 
 # Sean
-* Worked - Went over P2 details
-* Will work - Continue to study for P2
-* Roadblocks - None
+* Worked - Kanban board, specs for project 1, took practice ADM
+* Will work - finish Kanban cards, working on project 1
+* Roadblocks - no roadblocks
+
+# Luz
+* Worked - going over trailheads, apex documentation, SOSL/SOQL, made flashcards
+* Will work - study for ADM and QC
+* Roadblocks - no roadblocks
 
 # Gabe
-* Worked - Reviewed Week 6 content, 
-* Will work - Study for QC, lay out the foundations for P2
-* Roadblocks - None
+* Worked - studying for QC, worked on trailheads, took a practice ADM
+* Will work - write more Apex code, take another practice ADM
+* Roadblock - no roadblocks
 
 # Drew
-* Worked - Wrote flashcards to study for the quizzes, a mental breather.
-* Will work - Study for QC, laying out foundation for P2
-* Roadblocks - None
+* Worked - studied for adm, did a practice test, worked on trailheads
+* Will work - study for QC, work on trailheads, study for adm
+* Roadblock - get a better understanding of apex 
 
 --------------------------------------
 
-# 3/1/22
+# 2/15/22
 
 --------------------------------------
 
-# 3/2/22
+# 2/16/22
 
 --------------------------------------
 
-# 3/3/22
+# 2/17/22
 
 --------------------------------------
 
-# 3/4/22
+# 2/18/22
