@@ -48,69 +48,32 @@
 
 # 1/26/22
 
-# Gabe:
-   - worked on: declarative programming trails
-   - will work on: frontend for p0; process automation
+# Luz
+    - worked on: flashcards
+    - will work on: p0
 
-# Luz:
-   - worked on: trailmixes on declarative programming
-   - will work on: frontend p0;
+# Sean
+    - worked on: reviewing lecture vid/notes
+    - will work on: p0; data model, security
+# Gabe
+    - worked on: working on p0; UI
+    - will work on: data model; security
 
-# Nai:
-   - worked on: did the exercises for process automation; trailmixes for process builder
-   - will work on: frontend p0; trailmixes
+# Andrew
+     - working on: rewatching vids; slds
+     - will work on: ERD for p0
 
-# Drew:
-   - worked on: project 0 front end;
-   - will work on: project 0;
+# Nai
+    - worked on: lwc; 
+    - will work on: lwc; going over lecture; ERD
 
-# Sean:
-   - worked on: trailmixes;
-   - will work on: project 0
 --------------------------------------
 
 # 1/27/22
 
-# Gabe:
-   - worked on: trailhead; frontend for p0;
-   - will work on: frontend for p0; add apps to playground
 
-# Sean:
-   - worked on: trailheads; 
-   - will work on: project 0;
-
-# Drew: 
-   - worked on: project 0 part 2; data model & security
-   - will work on: trailheads; 
-
-# Luz:
-   - worked on: setting up dev tools for slds, lwc;frontend
-   - will work on: frontend
-
-# Nai: 
-   - worked on: project0; 
-   - will work on: project 0;
 
 --------------------------------------
 
 # 1/28/22
 
-# Nai:
-    - worked on: review lecture; flashcards;
-    - will work on: project 0;
-
-# Gabe:
-   - worked on: project0; trailhead; flashcards
-   - will work on: frontend, data security for p0;
-
-# Sean:
-   - worked on: project 0;
-   - will work on: project 0;
-
-# Drew:
-   - worked on: part 2 & 3 project 0;
-   - will work on: project 0; flashcards
-
-# Luz:
-   - worked on: review lecture; frontend for project0
-   - will work on: project 0 all parts;
