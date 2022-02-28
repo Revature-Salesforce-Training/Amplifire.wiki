@@ -1,4 +1,4 @@
-**Drew:**
+**Drew
 1. worked on trailheads
 2. working on calculator
 
