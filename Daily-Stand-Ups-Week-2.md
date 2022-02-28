@@ -2,24 +2,28 @@
 
 # 1/24/22
 
-# Drew:
-    - worked on: flash cards, p0
-    - will work on: trailmixes
+**Gabe:**
+* Prepared for QC with JavaScript, LWC flashcards
+* Fixed Github Issue with Project 0, started to add SLDS elements
 
-# Nai:
-   - worked on: trailmixes
-   - will work on: p0;
 
-# Sean: 
-   - worked on: trailmixes; 
-   - will work on: project0
-# Luz:
-   - worked on: lecture; flashcards
-   - will work on: p0 front end
+**Nai:**
+- QC preparation
+- Practicing JS with Trailheads and Calc exercise
 
-# Gabe:
-   - worked on: prep for quiz, trailheads;
-   - will work on: UI, data mgmt;
+
+**Luz:**
+♦ worked on flashcards and ethan's exercises.
+
+**Drew:**
+
+♦ Worked on JS Calculator functionality, started trailheads
+♦ Need to study for QC for Tuesday
+
+**Sean:**
+- Worked on LWC trailhead
+- Will be working on p0 part 1
+
 --------------------------------------
 
 # 1/25/22
