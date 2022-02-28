@@ -3,7 +3,7 @@
 # 2/21/22
 
 # Sean
-* Worked = Study for exam, created and wireframe and set up an experience cloud site
+* Worked - Study for exam, created and wireframe and set up an experience cloud site
 * Will work - Study for QC, implement Apex trigger for listing products
 * Roadblock - no roadblocks 
 
