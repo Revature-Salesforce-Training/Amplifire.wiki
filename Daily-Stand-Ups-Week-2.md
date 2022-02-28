@@ -1,0 +1,115 @@
+--------------------------------------
+
+# 1/24/22
+
+# Drew:
+    - worked on: flash cards, p0
+    - will work on: trailmixes
+
+# Nai:
+   - worked on: trailmixes
+   - will work on: p0;
+
+# Sean: 
+   - worked on: trailmixes; 
+   - will work on: project0
+# Luz:
+   - worked on: lecture; flashcards
+   - will work on: p0 front end
+
+# Gabe:
+   - worked on: prep for quiz, trailheads;
+   - will work on: UI, data mgmt;
+--------------------------------------
+
+# 1/25/22
+
+# Sean:
+    - worked on: p0 frontend;
+    - will work on: qc studying;
+
+# Drew:
+    - worked on: trailmixes;
+    - will work on: qc and trailmixes
+
+# Gabe:
+    - worked on: trailmixes; reviewed quizzes;
+    - will work on: qc; project 0;
+
+# Nai:
+    - worked on: reviewing/studying for qc;
+    - will work on: project0;
+
+# Luz:
+    - worked on: reviewing for qc;
+    - will work on: frontend;  
+--------------------------------------
+
+# 1/26/22
+
+# Gabe:
+   - worked on: declarative programming trails
+   - will work on: frontend for p0; process automation
+
+# Luz:
+   - worked on: trailmixes on declarative programming
+   - will work on: frontend p0;
+
+# Nai:
+   - worked on: did the exercises for process automation; trailmixes for process builder
+   - will work on: frontend p0; trailmixes
+
+# Drew:
+   - worked on: project 0 front end;
+   - will work on: project 0;
+
+# Sean:
+   - worked on: trailmixes;
+   - will work on: project 0
+--------------------------------------
+
+# 1/27/22
+
+# Gabe:
+   - worked on: trailhead; frontend for p0;
+   - will work on: frontend for p0; add apps to playground
+
+# Sean:
+   - worked on: trailheads; 
+   - will work on: project 0;
+
+# Drew: 
+   - worked on: project 0 part 2; data model & security
+   - will work on: trailheads; 
+
+# Luz:
+   - worked on: setting up dev tools for slds, lwc;frontend
+   - will work on: frontend
+
+# Nai: 
+   - worked on: project0; 
+   - will work on: project 0;
+
+--------------------------------------
+
+# 1/28/22
+
+# Nai:
+    - worked on: review lecture; flashcards;
+    - will work on: project 0;
+
+# Gabe:
+   - worked on: project0; trailhead; flashcards
+   - will work on: frontend, data security for p0;
+
+# Sean:
+   - worked on: project 0;
+   - will work on: project 0;
+
+# Drew:
+   - worked on: part 2 & 3 project 0;
+   - will work on: project 0; flashcards
+
+# Luz:
+   - worked on: review lecture; frontend for project0
+   - will work on: project 0 all parts;
