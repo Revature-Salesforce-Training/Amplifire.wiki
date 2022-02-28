@@ -1,6 +1,6 @@
 --------------------------------------
 
-# 1/31/22
+# 2/7/22
 
 # Drew:
     - worked on: ERD for p0; flashcards; frontend for p0;
@@ -22,7 +22,7 @@
    - will work on: adding to UI; study data mngmt;
 --------------------------------------
 
-# 2/1/22
+# 2/8/22
 
 # Sean:
     - worked on: frontend of project0;
@@ -45,7 +45,7 @@
     - will work on: frontend;  
 --------------------------------------
 
-# 2/2/22
+# 2/9/22
 
 # Gabe:
    - worked on: trailmixes on declarative programming
@@ -68,7 +68,7 @@
    - will work on: project 0
 --------------------------------------
 
-# 2/3/22
+# 2/10/22
 
 # Gabe:
    - worked on: trailhead; frontend for p0;
@@ -92,7 +92,7 @@
 
 --------------------------------------
 
-# 2/4/22
+# 2/11/22
 
 # Nai:
     - worked on: review lecture; flashcards;
