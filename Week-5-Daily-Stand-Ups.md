@@ -74,6 +74,45 @@
 
 # 2/24/22
 
+# Luz 
+* Worked - Did some reading on triggers to come up with use case for trigger. Close to writing the trigger. 
+* Will work - Complete trigger, connect component to backend.
+* Roadblocks - Calculating stats on backend.
+ 
+# Sean
+* Worked - Working on Products component, fixing a bug in the conditional rendering from navigation. 
+* Will work -  Work on trigger and fix bug today.
+* Roadblocks - Tracking down the conditional rendering bug.
+
+# Gabe
+* Worked - Added trigger to auto-populate order with delivery, added new methods for apex class
+* Will work - Create case assignment rules + add SLDS to component.
+* Roadblocks - Testing
+
+# Drew
+* Worked - Worked on component and trying to select panels to view, researched more on triggers
+* Will work - Completing component and trigger
+* Roadblocks - Getting component to work correctly
 --------------------------------------
 
 # 2/25/22
+
+# Luz 
+* Worked - Finished trigger and component
+* Will work - Escalation rule
+* Roadblocks - None
+ 
+# Sean
+* Worked - Finished requirements for P1
+* Will work - Studying QC for the weekend
+* Roadblocks - None
+
+# Gabe
+* Worked - Made final edits to components, added return fields/more css
+* Will work - Presentation, study for QC
+* Roadblocks - None
+
+# Drew
+* Worked - Completed component and trigger for P1
+* Will work - Presentation, QC, trailheads
+* Roadblocks - None
