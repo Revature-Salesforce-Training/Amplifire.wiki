@@ -61,7 +61,7 @@ Making sure that we all know how the business model works, how the ERD works, an
 
 ---------------------------------------------------------------------
 
-# Project Zero Sprint Retrospective
+# Project 1 Sprint Retrospective
 - Luz Angel Orejel
 - 2/28/22
 - Cohort 20220118
