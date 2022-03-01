@@ -26,6 +26,26 @@
 
 # 3/1/22
 
+# Luz 
+* Worked - Did an ADM practice exam and got 65%, choose component and start coding.
+* Will work - Learn Aura and build component. 
+* Roadblocks - None
+ 
+# Sean
+* Worked - Worked on Data Model, studied for QC and familiarized with scratch org.
+* Will work - get started on component.
+* Roadblocks - None
+
+# Gabe
+* Worked - I studied for QC, created wireframe and decided to take on the Leads component
+* Will work - Study Aura, implement Lead component by EOW.
+* Roadblocks - None
+
+# Drew
+* Worked - Fixed Wiki, studied for QC, started implementing lwc component.
+* Will work - Study for certs, push code from branch, study Aura
+* Roadblocks - None
+
 --------------------------------------
 
 # 3/2/22
