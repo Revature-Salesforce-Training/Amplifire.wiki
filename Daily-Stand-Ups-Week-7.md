@@ -50,6 +50,26 @@
 
 # 3/2/22
 
+# Luz 
+* Worked - 
+* Will work - 
+* Roadblocks - None
+ 
+# Sean
+* Worked - 
+* Will work - 
+* Roadblocks - None
+
+# Gabe
+* Worked - 
+* Will work - 
+* Roadblocks - None
+
+# Drew
+* Worked - 
+* Will work - 
+* Roadblocks - None
+
 --------------------------------------
 
 # 3/3/22
