@@ -51,24 +51,24 @@
 # 3/2/22
 
 # Luz 
-* Worked - 
-* Will work - 
+* Worked - ADM studying, made flashcards and took another practice exam.
+* Will work - Study aura components, do the challenge, figure out how to make components work together.
 * Roadblocks - None
  
 # Sean
-* Worked - 
-* Will work - 
-* Roadblocks - None
+* Worked - Finished the data model, started to look into component ideas for P2
+* Will work - Study Aura components and figure out how components can work together.
+* Roadblocks - Finding time to study
 
 # Gabe
-* Worked - 
-* Will work - 
+* Worked - Started an Aura component and studied how to write it. 
+* Will work - Study more aura, push code as soon as more is taught about events + how components work together.
 * Roadblocks - None
 
 # Drew
-* Worked - 
-* Will work - 
-* Roadblocks - None
+* Worked - Study for the ADM cert, taking practice exams
+* Will work - Study more Aura and how they communicate, do more ADM studying
+* Roadblocks - Finding time to sleep
 
 --------------------------------------
 
