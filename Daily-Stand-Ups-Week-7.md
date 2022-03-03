@@ -74,6 +74,26 @@
 
 # 3/3/22
 
+# Luz 
+* Worked - ADM cert practice, doing topic exams and hovering over just passing.
+* Will work - Continue studying for ADM this Sunday. Integrate Activities object in P2.
+* Roadblocks - None
+ 
+# Sean
+* Worked - Did the exercises for the second challenge.
+* Will work - Deep diving into Aura events.
+* Roadblocks - Difficulty surrounding getting events to work.
+
+# Gabe
+* Worked -  Created apex class, aura component, and tigger, still working.
+* Will work - Get portfolio in by tomorrow, continue to get work done on P2 initial requirements
+* Roadblocks - Figure out how use case for trigger.
+
+# Drew
+* Worked - Studied for cert and tried to figure out Aura continuously.
+* Will work - Do more studying and working on aura component. 
+* Roadblocks - None
+
 --------------------------------------
 
 # 3/4/22
