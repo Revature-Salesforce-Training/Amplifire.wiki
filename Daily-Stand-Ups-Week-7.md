@@ -97,3 +97,23 @@
 --------------------------------------
 
 # 3/4/22
+
+# Luz 
+* Worked - Tried to submit first draft of portfolio, studied for ADM with flashcards
+* Will work - Have most of the aura component done - testimonials page.
+* Roadblocks - None
+ 
+# Sean
+* Worked - Figured out idea for component and studied
+* Will work - Learn more about Aura and complete component
+* Roadblocks - None
+
+# Gabe
+* Worked - Finished trigger, edited component
+* Will work - Do some testing for trigger and class, finish portfolio
+* Roadblocks - None
+
+# Drew
+* Worked - Did some studying for ADM, 
+* Will work - Create portfolio, continue studying for ADM
+* Roadblocks - None
