@@ -1,0 +1,50 @@
+# Week 8 Stand ups
+
+## Monday, 3/7/22
+**Luz:**
+Test taking, Aura components. Polishing components.
+
+**Gabe:**
+Aura component, Apex testing. Planning coordination between components, consistency.
+
+**Drew:**
+Practice for test, grasping aura components.
+
+**Sean:**
+Exam prep, aura components, coordinating with other member components.
+
+## Tuesday, 3/8/22
+**Luz:**
+
+**Gabe:**
+
+**Drew:**
+
+**Sean:**
+
+## Wednesday, 3/9/22
+**Luz:**
+
+**Gabe:**
+
+**Drew:**
+
+**Sean:**
+
+## Thursday, 3/10/22
+**Luz:**
+
+**Gabe:**
+
+**Drew:**
+
+**Sean:**
+
+## Friday, 3/11/22
+**Luz:**
+
+**Gabe:**
+
+**Drew:**
+
+**Sean:**
