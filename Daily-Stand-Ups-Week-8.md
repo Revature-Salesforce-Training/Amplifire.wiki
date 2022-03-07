@@ -1,4 +1,5 @@
 # Week 8 Stand ups
+https://github.com/Revature-Salesforce-Training/Amplifire/projects/5
 
 ## Monday, 3/7/22
 **Luz:**
