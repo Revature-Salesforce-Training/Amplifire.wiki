@@ -16,12 +16,16 @@ Exam prep, aura components, coordinating with other member components.
 
 ## Tuesday, 3/8/22
 **Luz:**
+Bugs with dev console not loading, figured it out though! Finalizing components.
 
 **Gabe:**
+Figured out packages, built unlocked package. More digging 
 
 **Drew:**
+Worked on components, finalizing. Finalizing apex and testing today.
 
 **Sean:**
+Apex callout finished, trigger finished. Today, polishing components, bringing it all together.
 
 ## Wednesday, 3/9/22
 **Luz:**
