@@ -7,8 +7,8 @@ Team AuraForce
 ## Group
 
 ### Agile Data
-- **Sprint**: 
-- **Velocity**: 
+- **Sprint**: 30
+- **Velocity**: 1 1/2 weeks
 
 ### What went well?
 - Collaboration was even better this time around
@@ -43,13 +43,14 @@ We could improve individual time management. Some of us worked until the last se
 ---
 
 ## Luz Angel Orejel
-## What went well?
-
+### What went well?
+- 
 	
-## What could be improved?
- 
+### What could be improved?
+- 
 
-- Steps to improve:
+### Steps to improve:
+- 
 
 ---
 
