@@ -28,13 +28,17 @@ Worked on components, finalizing. Finalizing apex and testing today.
 Apex callout finished, trigger finished. Today, polishing components, bringing it all together.
 
 ## Wednesday, 3/9/22
-**Luz:**
+**Luz:** 
+Working hard toward project completion. Looking forward to p3
 
 **Gabe:**
+Working hard toward project completion. Looking forward to p3
 
 **Drew:**
+Working hard toward project completion. Looking forward to p3
 
 **Sean:**
+Working hard toward project completion. Looking forward to p3
 
 ## Thursday, 3/10/22
 **Luz:**
