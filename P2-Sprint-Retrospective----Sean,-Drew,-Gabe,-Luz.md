@@ -52,7 +52,7 @@ Team AuraForce
 - **Velocity**:
 
 ## What went well?
-For P2, we were more organized and had a set idea for what we wanted our site to look like for the beginning. We collaborated on components well, helped each other out when one of us was stuck, and brought it all together fine to present. Each person knew early on what they needed to individually do, and therefore the process was streamlined.
+For P2, we were more organized and had a set idea for what we wanted our site to look like from the beginning. We collaborated on components well, helped each other out when one of us was stuck, and brought it all together in the end to present. Each person knew early on what they needed to individually do, and therefore the process was streamlined.
 
 ## What could be improved?
 We could improve individual time management. Some of us worked until the last second given that there was still some studying left to do with the Admin Certification exam, and not all the invidiual required features were completed. Also, testing each of our features can go smoother. We should make sure our components and features work before we present, and we should each learn how to write test classes. Each has their own pace, and perhaps we should dedicate more time to using the resources around us and making sure everything gets done.
