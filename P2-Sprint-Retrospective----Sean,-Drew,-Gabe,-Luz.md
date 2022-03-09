@@ -44,13 +44,14 @@ We could improve individual time management. Some of us worked until the last se
 
 ## Luz Angel Orejel
 ### What went well?
-- 
+- For me, I felt our communication was better and we each had solid ideas that could start immediately. We chose a project idea early and it paid off. We all tried to help each other at various points, which is huge. Our presentation skills, or 'soft skills', are better than last time;
 	
 ### What could be improved?
-- 
+- As a group, we could communicate/coordinate better. 
+- Testing was an issue for some of us.
 
 ### Steps to improve:
-- 
+- Review lecture notes; study the docs; and try to play with the framework to get to know it.
 
 ---
 
