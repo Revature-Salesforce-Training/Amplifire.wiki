@@ -78,10 +78,34 @@ We could improve individual time management. Some of us worked until the last se
 
 ---------------------------------------------------------------------
 
+## Project 2 Sprint Retrospective
+- Sean Whitley
+- 2/28/22
+- Cohort 20220118
+
+### What went well?
+- grasping Aura and the lightning framework
+- utilizing sfdx commands
+- package based development
+- understanding apex and callouts
+	
+### What could be improved?
+- css skills still leave much to be desired on my end
+- A lot of my time/focus was on the ADM re-attempt, and took away from project time
+
+### Steps to improve:
+- practice css
+- time management improvements
+
+---------------------------------------------------------------------
+
 # P2 Retrospective - Group 
 
 
 ## What went well?
-
+- Collaboration was even better this time around
+- Creative, focused business feature ideas
 
 ## What could be improved?
+- Testing
+- Implementation
