@@ -20,7 +20,7 @@ Team AuraForce
 
 ---
 
-##Drew Williams
+## Drew Williams
 
 ### What went well?
 -Absorbing as much information as possible to continue to get better at coding. 
