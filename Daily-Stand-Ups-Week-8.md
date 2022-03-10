@@ -42,12 +42,16 @@ Working hard toward project completion. Looking forward to p3
 
 ## Thursday, 3/10/22
 **Luz:**
+Review visualforce, apex api services. Working on pokedex.
 
 **Gabe:**
+Review visualforce, start pokedex. Work on pokedex.
 
 **Drew:**
+Visualforce work. Pokedex building
 
 **Sean:**
+Review visualforce. Writing Apex controllers.
 
 ## Friday, 3/11/22
 **Luz:**
