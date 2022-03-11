@@ -54,10 +54,14 @@ Visualforce work. Pokedex building
 Review visualforce. Writing Apex controllers.
 
 ## Friday, 3/11/22
-**Luz:**
+**Luz:** 
+Practice ADM cert material, more of the same today.
 
 **Gabe:**
+VF page, displaying data. PD1 exam prep.
 
 **Drew:**
+ADM practice. PD1 practice and cumulative assessment/qc next week.
 
 **Sean:**
+Datamodeling json from api, going into vf controllers and pages.
