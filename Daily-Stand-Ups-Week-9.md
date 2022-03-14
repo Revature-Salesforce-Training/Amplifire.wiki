@@ -12,4 +12,5 @@ Took PD1 practice exam, visualforce hackathon, and caught up with Trial Of The T
 Took PD1 practice exam, studied for cumulative and visualforce, relaxed
 
 **Sean:**
+Planning for p3, looking forward to more planning after cumulatives
 
